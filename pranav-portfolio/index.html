@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pranav — I build things that watch, sort, and verify</title>
+<meta name="description" content="Pranav Machireddy. Computer science student at Amrita Vishwa Vidyapeetham. Computer vision, blockchain, and agents that do the boring parts.">
+<meta property="og:title" content="Pranav — I build things that watch, sort, and verify">
+<meta property="og:description" content="Computer science student. Eight projects in computer vision, blockchain and AI agents.">
+<meta property="og:image" content="https://pranav-machireddy.vercel.app/public/img/scene-hall.jpg">
+<meta property="og:url" content="https://pranav-machireddy.vercel.app/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://pranav-machireddy.vercel.app/">
+<meta name="theme-color" content="#04060a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="public/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="public/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pranav Machireddy — Portfolio">
+<meta name="twitter:description" content="CSE student. Computer vision, blockchain and full-stack projects.">
+<meta name="twitter:image" content="https://pranav-machireddy.vercel.app/public/img/scene-hall.jpg">
+<link rel="preload" href="public/font/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="public/font/grotesk-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pranav Machireddy",
+  "url": "https://pranav-machireddy.vercel.app/",
+  "email": "mailto:machireddy12@gmail.com",
+  "jobTitle": "Computer Science student",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Amrita Vishwa Vidyapeetham"
+  },
+  "knowsAbout": ["Computer vision","Blockchain","Full-stack development",
+                 "Machine learning","Operating systems","Data structures"],
+  "sameAs": [
+    "https://github.com/Pranava-M",
+    "https://www.linkedin.com/in/pranav-machireddy-554163311"
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="palette" id="commandPalette" role="dialog" aria-modal="true"
+     aria-labelledby="paletteTitle" hidden>
+  <div class="palette__backdrop" data-close-palette></div>
+  <div class="palette__panel">
+    <div class="palette__head">
+      <h2 class="palette__title" id="paletteTitle">Jump to</h2>
+      <button type="button" class="palette__close" data-close-palette aria-label="Close">&times;</button>
+    </div>
+    <input id="paletteInput" type="text" autocomplete="off" spellcheck="false"
+           placeholder="Type a section, project or link…" aria-label="Search">
+    <ol class="palette__list" id="paletteList"></ol>
+    <p class="palette__foot"><kbd>&uarr;</kbd><kbd>&darr;</kbd> move
+       <kbd>&crarr;</kbd> open <kbd>esc</kbd> close</p>
+  </div>
+</div>
+<div class="vignette" aria-hidden="true"></div>
+
+<a href="#hall" class="skip">Skip to projects</a>
+<header class="topbar">
+  <a class="topbar__mark" href="#entrance">Pranav <span>B.Tech CSE &middot; Amrita &middot; 2028</span></a>
+  <nav aria-label="Sections"><ol id="railList"></ol></nav>
+  <ul class="topbar__links">
+    <li><button class="cmdk" id="commandTrigger" type="button">
+      Jump to <kbd>Ctrl</kbd><kbd>K</kbd>
+    </button></li>
+    <li><a href="https://github.com/Pranava-M" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/pranav-machireddy-554163311" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="case-studies.html">Case studies</a></li>
+    <li><a href="mailto:machireddy12@gmail.com">Email</a></li>
+  </ul>
+</header>
+
+<main>
+
+  <!-- 1 ................................................. ENTRANCE -->
+  <section class="scene" id="entrance" data-scene="entrance" style="--len:260vh">
+    <div class="scene__pin">
+      <div class="hero">
+        <p class="hero__eyebrow">Amrita Vishwa Vidyapeetham &middot; B.Tech CSE &middot; 2028</p>
+        <h1 class="wordmark" id="wordmark" aria-label="Pranav"></h1>
+        <canvas class="hero__figure" id="heroFigure" aria-hidden="true"></canvas>
+        <video id="heroVideo" playsinline muted loop autoplay preload="auto" aria-hidden="true">
+          <source src="public/video/hero.mp4" type="video/mp4">
+        </video>
+        <p class="hero__tagline">I build things that watch, sort, and verify.</p>
+      </div>
+      <div class="scrollcue" aria-hidden="true"><span></span>scroll</div>
+    </div>
+  </section>
+
+
+  <!-- 1b ................................................ ABOUT -->
+  <section class="scene" id="about" data-scene="about" style="--len:190vh">
+    <div class="scene__pin">
+      <img class="plate" src="public/img/scene-about.jpg" alt="" aria-hidden="true"
+           onerror="this.remove()">
+      <div class="plate__shade plate__shade--about" aria-hidden="true"></div>
+      <div class="about">
+        <div class="about__col">
+          <h2>About</h2>
+          <p class="about__lead">I'm a second-year computer science student at Amrita
+             Vishwa Vidyapeetham, and I build things that watch, sort, and verify.</p>
+          <p>Most of what I make sits in one of a few places: computer vision that reads
+             what a camera sees, blockchain that makes a record hard to quietly change,
+             agents that take a boring job off someone's hands, and full-stack apps with
+             a real database behind them. Eight projects so far, all of them running,
+             all of them on GitHub.</p>
+          <p>I'm looking for a software internship where I'd be writing real code against
+             real users, rather than watching someone else do it.</p>
+          <p class="about__resume" id="resumeSlot" hidden>
+            <a href="public/doc/resume.pdf" download>Download my resume (PDF)</a>
+          </p>
+        </div>
+        <aside class="about__col about__col--edu">
+          <h3>Education</h3>
+          <p class="edu__school">Amrita Vishwa Vidyapeetham, Ettimadai</p>
+          <p class="edu__meta">B.Tech, Computer Science &amp; Engineering<br>2024 &ndash; 2028 (expected)</p>
+          <h3 class="edu__h">Coursework</h3>
+          <ul class="edu__list">
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Object-Oriented Programming</li>
+            <li>Database Management Systems</li>
+            <li>Computer Networks</li>
+            <li>Principles of Functional Languages</li>
+            <li>Python Programming</li>
+            <li>Web Development Fundamentals</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 ................................................. TOOLKIT -->
+  <section class="scene" id="universe" data-scene="universe" style="--len:240vh">
+    <div class="scene__pin">
+      <img class="plate" src="public/img/scene-universe.jpg" alt="" aria-hidden="true">
+      <div class="plate__shade" aria-hidden="true"></div>
+      <div class="ribbon" aria-hidden="true"></div>
+      <p class="sideRail" aria-hidden="true">build · break · read the docs · build again</p>
+      <header class="sceneHead sceneHead--centre">
+        <h2>The toolkit</h2>
+        <p>What I reach for, and what I have actually shipped with it.</p>
+      </header>
+      <div class="orbit" id="orbit"></div>
+    </div>
+  </section>
+
+  <!-- 3 ................................................. TIMELINE -->
+  <section class="scene" id="timeline" data-scene="timeline" style="--len:420vh">
+    <div class="scene__pin">
+      <header class="sceneHead sceneHead--left">
+        <h2 id="timeHead">A journey<br>through time</h2>
+        <p id="timeSub">Started 2024. Every entry is dated and has a certificate behind it.</p>
+      </header>
+
+      <div class="halls" id="timeWalls">
+        <div class="hall" data-page="1">
+          <img class="plate" src="public/img/scene-timeline.jpg" alt="" aria-hidden="true">
+          <div class="plate__shade plate__shade--warm" aria-hidden="true"></div>
+          <div class="clockhand" id="clockHand" aria-hidden="true"></div>
+          <div class="arc" id="arc"></div>
+          <div class="yearcard" id="yearCard" hidden></div>
+        </div>
+      </div>
+
+      <nav class="pager" id="timePager" aria-label="Timeline and certificates">
+        <button type="button" class="pager__arrow" data-step="-1" aria-label="Previous">&larr;</button>
+        <ol class="pager__dots" id="timeDots">
+          <li><button type="button" data-page="0">The journey</button></li>
+        </ol>
+        <button type="button" class="pager__arrow" data-step="1" aria-label="Next">&rarr;</button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 4 ................................................. PROJECTS -->
+  <section class="scene" id="hall" data-scene="hall" style="--len:440vh">
+    <div class="scene__pin">
+      <p class="sideRail sideRail--hall" aria-hidden="true">computer vision &middot; blockchain &middot; agents &middot; real users</p>
+      <header class="sceneHead sceneHead--left">
+        <h2>Projects</h2>
+        <p id="hallCount">Open one.</p>
+      </header>
+      <div class="halls" id="halls"></div>
+      <nav class="pager" id="pager" aria-label="Project walls">
+        <button type="button" class="pager__arrow" data-step="-1" aria-label="Previous wall">&larr;</button>
+        <ol class="pager__dots" id="pagerDots"></ol>
+        <button type="button" class="pager__arrow" data-step="1" aria-label="Next wall">&rarr;</button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 5 ................................................. CONTACT -->
+  <section class="scene" id="contact" data-scene="contact" style="--len:200vh">
+    <div class="scene__pin">
+      <img class="plate" src="public/img/scene-finale.jpg" alt="" aria-hidden="true">
+      <div class="plate__shade plate__shade--finale" aria-hidden="true"></div>
+      <div class="outro">
+        <p class="outro__kicker">Second year. Open to internships.</p>
+        <h2>Pranav Machireddy</h2>
+        <ul class="links">
+          <li><a href="https://github.com/Pranava-M" rel="me noopener" target="_blank">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/pranav-machireddy-554163311" rel="me noopener" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:machireddy12@gmail.com">machireddy12@gmail.com</a></li>
+        </ul>
+
+        <form class="contact" id="contactForm" novalidate>
+          <p class="contact__intro">Or send me a message here.</p>
+          <div class="contact__row">
+            <label>
+              <span>Your name</span>
+              <input type="text" name="name" required autocomplete="name" placeholder="Name">
+            </label>
+            <label>
+              <span>Your email</span>
+              <input type="email" name="email" required autocomplete="email" placeholder="you@company.com">
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="3" required placeholder="What would you like to talk about?"></textarea>
+          </label>
+          <input type="checkbox" name="botcheck" class="contact__hp" tabindex="-1" autocomplete="off">
+          <div class="contact__foot">
+            <button type="submit" id="contactSend">Send message</button>
+            <p class="contact__status" id="contactStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <p class="outro__foot">Built from scratch &mdash; no template, no page builder.
+          <a href="https://github.com/Pranava-M" target="_blank" rel="noopener">Source</a>.</p>
+      </div>
+  </section>
+
+</main>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Management — case study | Pranav</title>
+<meta name="description" content="Modelling patients, doctors, appointments, queues and beds in Java, and keeping three user roles apart.">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/case.css">
+</head>
+<body class="case">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="topbar__mark" href="index.html">Pranav <span>case study</span></a>
+  <ul class="topbar__links">
+    <li><a href="case-studies.html">&larr; All case studies</a></li>
+    <li><a href="https://github.com/Pranava-M/Hospital_mangment_system" target="_blank" rel="noopener">Repository</a></li>
+  </ul>
+</header>
+
+<main class="doc">
+  <article>
+    <p class="doc__kicker">Case study &middot; 2026</p>
+    <h1>Hospital Management</h1>
+    <p class="doc__lead">A hospital isn&rsquo;t one workflow, it&rsquo;s several running
+       at once and touching the same records. A patient books; a doctor prescribes; an
+       administrator allocates a bed. This was an attempt to represent that properly in
+       code &mdash; the entities, their relationships, and the fact that three
+       different people see three different systems.</p>
+
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Built it end to end</dd></div>
+      <div><dt>Year</dt><dd>2026</dd></div>
+      <div><dt>Stack</dt><dd>Java, OOP, collections, package architecture</dd></div>
+      <div><dt>Status</dt><dd>Console application &mdash; academic project</dd></div>
+    </dl>
+
+    <section>
+      <h2>The problem</h2>
+      <p>Hospital operations are easy to describe and hard to model. Patients,
+         doctors, appointments, prescriptions, queues and in-patient beds are all
+         separate things, but almost every operation touches several of them at once,
+         and each of the three roles is allowed to do a different subset.</p>
+      <p>Get the model wrong and every feature afterwards fights it.</p>
+    </section>
+
+    <section>
+      <h2>The decision: model it with objects, not with screens</h2>
+      <p>The main choice was to lean on object-oriented design &mdash; interfaces,
+         polymorphism, encapsulation, composition and collections &mdash; rather than
+         start from a user interface and let the data structure follow.</p>
+      <p>That meant asking what a doctor <em>is</em> before asking what a doctor
+         <em>sees</em>: interfaces for behaviours shared across roles, composition
+         where one entity genuinely contains another, and a package structure that
+         keeps the patient, doctor and admin workflows apart so they can&rsquo;t reach
+         into each other by accident.</p>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 860 250" role="img" aria-labelledby="dH">
+          <title id="dH">Three roles — patient, doctor and administrator — each with
+            their own workflow, all operating on a shared core of records.</title>
+          <g font-family="'Space Grotesk',sans-serif" font-size="11.5" fill="#ede4d8">
+            <rect x="30"  y="24" width="200" height="52" rx="2" fill="#0c1219" stroke="#39424e"/>
+            <text x="48" y="55">Patient workflow</text>
+            <rect x="330" y="24" width="200" height="52" rx="2" fill="#0c1219" stroke="#39424e"/>
+            <text x="348" y="55">Doctor workflow</text>
+            <rect x="630" y="24" width="200" height="52" rx="2" fill="#0c1219" stroke="#39424e"/>
+            <text x="648" y="55">Admin workflow</text>
+
+            <rect x="180" y="150" width="500" height="66" rx="2" fill="#0c1219" stroke="#ff6a1b"/>
+            <text x="204" y="180">Shared core</text>
+            <text x="204" y="200" fill="#7c8794" font-size="10.5">patients &middot; doctors &middot; appointments &middot; prescriptions &middot; queues &middot; beds</text>
+
+            <line x1="130" y1="78" x2="300" y2="148" stroke="#39424e"/>
+            <line x1="430" y1="78" x2="430" y2="148" stroke="#39424e"/>
+            <line x1="730" y1="78" x2="560" y2="148" stroke="#39424e"/>
+          </g>
+        </svg>
+        <figcaption>Three separate front doors, one set of records behind them.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>What took longest</h2>
+      <p>Managing the interactions. Patients, doctors, appointments, prescriptions,
+         queues and beds all reference each other, and every one of those links is a
+         place where the roles could bleed into one another &mdash; a patient reaching
+         data only a doctor should see, or an admin operation quietly changing
+         something a doctor owns.</p>
+      <p>Keeping the three roles genuinely separate while they all operate on the same
+         records was harder than any individual feature.</p>
+    </section>
+
+    <section>
+      <h2>What I&rsquo;d do differently</h2>
+      <ul class="doc__list">
+        <li>Replace the console interface with a web front end. The model would survive
+            the change; that&rsquo;s rather the point of having built it this way.</li>
+        <li>Use a real database instead of in-memory and file-based storage. Nothing
+            currently survives a restart.</li>
+        <li>Add proper authentication and role-based access control, so the separation
+            between roles is enforced by the system rather than by the menu the user
+            happens to be looking at.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Honest status</h2>
+      <p>Just me. Built and tested as an academic project, with no real users and no
+         real hospital data. It demonstrates the design, not a deployment.</p>
+    </section>
+
+    <p class="doc__cta">
+      <a href="https://github.com/Pranava-M/Hospital_mangment_system" target="_blank" rel="noopener">Read the code</a>
+      <a href="case-studies.html">All case studies</a>
+    </p>
+  </article>
+</main>
+</body>
+</html>

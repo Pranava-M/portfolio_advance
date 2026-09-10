@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies | Pranav</title>
+<meta name="description" content="Longer write-ups of three projects — the decisions, what broke, and what I'd do differently.">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="src/case.css">
+</head>
+<body class="case">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="topbar__mark" href="index.html">Pranav <span>case studies</span></a>
+  <ul class="topbar__links">
+    <li><a href="index.html">&larr; Back to portfolio</a></li>
+    <li><a href="https://github.com/Pranava-M" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</header>
+
+<main class="doc doc--wide">
+  <p class="doc__kicker">Four write-ups</p>
+  <h1>Case studies</h1>
+  <p class="doc__lead">A project card tells you what something is. These tell you how it
+     was decided &mdash; the fork in the road, the part that broke, and what I&rsquo;d
+     do differently now. Pick one.</p>
+
+  <ul class="studies">
+    <li>
+      <a href="case-vericred.html">
+        <span class="studies__meta">2026 &middot; Python, Solidity, Polygon</span>
+        <h2>VeriCred</h2>
+        <p>Gig workers do reliable work and still score in the 400s, because the thing
+           that decides the score is the one thing the job doesn&rsquo;t generate. This
+           scores them on platform history instead, and writes each decision somewhere
+           it can&rsquo;t be quietly changed.</p>
+        <span class="studies__ask">Why a blockchain here at all &rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a href="case-expos.html">
+        <span class="studies__meta">2026 &middot; SPL, XSM machine</span>
+        <h2>EXPOS-NITC</h2>
+        <p>An operating system built up one stage at a time &mdash; filesystem,
+           bootstrap loader, executable handling, interrupts, kernel stack. The lowest
+           level I&rsquo;ve worked at, and the place where a one-line mistake means
+           nothing boots at all.</p>
+        <span class="studies__ask">Why build it in stages &rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a href="case-hospital.html">
+        <span class="studies__meta">2026 &middot; Java, OOP</span>
+        <h2>Hospital Management</h2>
+        <p>Patients, doctors, appointments, prescriptions, queues and beds, with three
+           separate roles moving through the same system. An exercise in modelling
+           relationships properly rather than in building a UI.</p>
+        <span class="studies__ask">Keeping three roles apart &rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a href="case-ml.html">
+        <span class="studies__meta">2026 &middot; Python, scikit-learn</span>
+        <h2>Predicting gig driver earnings</h2>
+        <p>Two questions on one dataset &mdash; how much a driver earns from a ride, and
+           whether the ride completes at all. Ten algorithms compared, then only the
+           finalists tuned. Earnings came out at R&sup2; 0.93; ride completion came out
+           at ROC-AUC 0.52, which is a coin toss. One of those results is worth more
+           than the other.</p>
+        <span class="studies__ask">94% accurate and still useless &mdash; why &rarr;</span>
+      </a>
+    </li>
+  </ul>
+
+  <p class="doc__cta">
+    <a href="index.html">Back to the portfolio</a>
+    <a href="https://github.com/Pranava-M" target="_blank" rel="noopener">All repositories</a>
+  </p>
+</main>
+</body>
+</html>
