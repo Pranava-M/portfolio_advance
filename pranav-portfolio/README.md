@@ -3,8 +3,6 @@
 https://mpranavportfolio.netlify.app/
 
 
-https://professionalport1.netlify.app/
-
 A five-scene cinematic portfolio. Written from scratch: no framework, no
 template, no build step. Open `serve.py` and it runs.
 
