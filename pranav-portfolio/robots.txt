@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pranav-machireddy.vercel.app/sitemap.xml
+Sitemap: https://pranava-m.github.io/portfolio_advance/pranav-portfolio/sitemap.xml
