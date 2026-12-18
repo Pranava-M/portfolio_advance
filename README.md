@@ -33,6 +33,9 @@ Then open http://localhost:8000.
 ## Project structure
 
 ```text
+index.html                  redirects to pranav-portfolio/
+404.html                    "not found" page GitHub Pages shows for any wrong URL
+tests/check_site.py         link, page-load and 404 checks (run in CI)
 pranav-portfolio/
 ├── index.html              the five scenes
 ├── case-*.html             case study pages
@@ -43,6 +46,18 @@ pranav-portfolio/
 ```
 
 Instructions for editing content and deploying are in [pranav-portfolio/README.md](pranav-portfolio/README.md).
+
+## Checking the site
+
+```bash
+pip install playwright && playwright install chromium
+python tests/check_site.py
+```
+
+It checks every local link and image, loads each page in Chromium at desktop and phone width
+(failing on JavaScript errors, missing files or sideways scrolling), and confirms a wrong URL
+shows the styled 404 page with a working link back. GitHub Actions runs it on every push and
+pull request.
 
 ---
 
